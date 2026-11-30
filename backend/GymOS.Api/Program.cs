@@ -139,5 +139,6 @@ app.MapDashboardEndpoints();
 app.MapPlansEndpoints();
 app.MapVisitEndpoints();
 app.MapDevEndpoints();
+app.MapGet("/ping-server", () => Results.Ok(new { server = "new-vps-179", time = DateTime.UtcNow }));
 
 app.Run();
