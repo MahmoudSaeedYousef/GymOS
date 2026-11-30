@@ -71,10 +71,42 @@ class AppLocalizationsEn extends AppLocalizations {
   String get passwordRequired => 'Password is required';
 
   @override
+  String get showPassword => 'Show password';
+
+  @override
+  String get hidePassword => 'Hide password';
+
+  @override
+  String get quickSettings => 'Quick Settings';
+
+  @override
+  String get serverStatus => 'Server Status';
+
+  @override
+  String get serverOnline => 'Connected';
+
+  @override
   String get loginButton => 'Sign In';
 
   @override
   String get invalidPhoneOrPassword => 'Invalid phone number or password';
+
+  @override
+  String get rateLimitTitle => 'Too Many Attempts';
+
+  @override
+  String rateLimitMessage(int seconds) {
+    return 'Too many login attempts. Please wait $seconds seconds before trying again.';
+  }
+
+  @override
+  String rateLimitCooldown(int seconds) {
+    return 'Please wait ${seconds}s';
+  }
+
+  @override
+  String get rateLimitExceeded =>
+      'Too many login attempts. Please wait before trying again.';
 
   @override
   String get welcomeToGymOS => 'Welcome to Gymmy';
